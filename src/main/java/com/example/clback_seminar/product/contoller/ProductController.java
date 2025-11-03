@@ -6,6 +6,7 @@ import com.example.clback_seminar.product.dto.res.ColorCountDtoList;
 import com.example.clback_seminar.product.dto.res.ReadAllProductDto;
 import com.example.clback_seminar.product.dto.res.ReadOneProductDto;
 import com.example.clback_seminar.product.service.ProductService;
+import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
@@ -31,6 +32,7 @@ public class ProductController {
     }
 
     @PostMapping("/update")
+    @Transactional
     public void updateProduct(UpdateCountByColorDto updateCountByColorDto){
         productService.updateProduct(updateCountByColorDto);
     }

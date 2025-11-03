@@ -50,7 +50,7 @@ public class Product {
         this.isSellable = this.total_count > 0;
     }
 
-    public void updateTotalCount(int total_count){
-        this.total_count = total_count;
+    public void updateTotalCount(int new_count){
+        this.total_count = new_count;
     }
 }
